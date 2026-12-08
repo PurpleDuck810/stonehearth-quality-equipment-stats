@@ -1,7 +1,7 @@
 {
    "constants": {
       "quality_equipment_stats": {
-         "__comment": "默认按价值倍率换算：(1 + net_worth_bonus) ^ net_worth_exponent。若想直接指定各品质倍率，可将 custom_multipliers 改为非空数组，例如 [1.0, 1.2, 1.5, 2.0]（依次对应普通、精良、卓越、大师级）。",
+         "__comment": "默认按价值倍率换算：(1 + net_worth_bonus) ^ net_worth_exponent。若想直接指定各品质倍率，可将 custom_multipliers 改为非空数组，例如 [1.0, 1.2, 1.5, 2.0]（依次对应普通、精巧、卓越、师匠品质）。",
          "net_worth_exponent": 0.5,
          "min_bonus_on_higher_quality": 1,
          "custom_multipliers": []
