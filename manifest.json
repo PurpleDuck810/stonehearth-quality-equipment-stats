@@ -1,0 +1,22 @@
+{
+   "info": {
+      "name": "Quality Equipment Stats / 品质装备数值加成",
+      "namespace": "quality_equipment_stats",
+      "version": 3
+   },
+   "author": "PurpleDuck810",
+   "default_locale": "en",
+   "dependencies": [
+      "stonehearth"
+   ],
+   "client_init_script": "file(quality_equipment_stats_client)",
+   "server_init_script": "file(quality_equipment_stats_server)",
+   "mixintos": {
+      "stonehearth:data:constants": "file(data/constants.json)"
+   },
+   "ui": {
+      "js": [
+         "file(ui/quality_equipment_stats.js)"
+      ]
+   }
+}
